@@ -21,6 +21,8 @@ export const intro: Localized = {
 // Filled spaces, by position (1 = top left, 56 = bottom right on desktop).
 const filled: Record<number, Exploration> = {
   // Draft: the freim logo as textured 3D pieces, printed on a white tee, on black (to be redone on a blank mockup).
+  // Jeans: an orange whip stitch along the pocket opening, ending in a satin-stitch dot (draft on a reference photo).
+  53: { src: "/explorations/jeans-pocket.jpg", label: "DENIM_01.JPG" },
   // Pills and dots: a frozen moment of them falling, from a physics simulation, on #000 (no words).
   54: { src: "/explorations/pills-dots.jpg", label: "PILLS_01.JPG" },
   // 10 Coffee, Tari's packaging brand, as TEN over COFFEE (one width, tight lines): Unbounded, fine print grain, cobalt #5B8CFF (6.6:1) on #000.
