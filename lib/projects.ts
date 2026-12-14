@@ -23,9 +23,26 @@ export type Project = {
   cardMotion?: "tile" | "cover"
   imageAlt?: Localized
   video?: string
+  // Kept at its own address but left out of the Home and Work grids and the case-study arrows.
+  hidden?: boolean
 }
 
 export const projects: Project[] = [
+  {
+    // A leading Spanish bank's digital expansion; the brand is never named. Content still to come from Tari.
+    slug: "digital-banking",
+    title: { en: "Digital Banking", es: "Banca digital" },
+    summary: {
+      en: "Taking a digital bank into new European markets.",
+      es: "Llevar un banco digital a nuevos mercados europeos.",
+    },
+    year: "2026",
+    tags: [
+      { en: "Experience Design", es: "Diseño de experiencia" },
+      { en: "Product Design", es: "Diseño de producto" },
+      { en: "International Expansion", es: "Expansión internacional" },
+    ],
+  },
   {
     slug: "innohub",
     title: { en: "Innohub", es: "Innohub" },
@@ -95,8 +112,13 @@ export const projects: Project[] = [
       { en: "Strategy", es: "Estrategia" },
     ],
     motion: "ops",
+    // Off the main grid for now: the page stays at /work/design-ops-strategy and its pictures live in Explorations.
+    hidden: true,
   },
 ]
+
+// The projects shown on Home and Work, in order: Digital Banking, Innohub, Fleet Connect, Service Design.
+export const listedProjects = projects.filter((project) => !project.hidden)
 
 export function getProject(slug: string) {
   return projects.find((project) => project.slug === slug)

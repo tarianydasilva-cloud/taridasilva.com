@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import { projects } from "@/lib/projects"
+import { listedProjects as projects } from "@/lib/projects"
 import { useLanguage } from "./language-provider"
 import { ProjectMedia } from "./project-media"
 import { ProjectMotion } from "./project-motion"

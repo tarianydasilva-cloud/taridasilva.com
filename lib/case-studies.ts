@@ -53,6 +53,36 @@ export type CaseStudy = {
 
 
 export const caseStudies: Record<string, CaseStudy> = {
+  // Grounded only in Tari's LinkedIn line ("Digital banking, international expansion: experience design ... product
+  // for new European markets, translating local business ..."). Everything in [brackets] waits for her.
+  "digital-banking": {
+    headline: {
+      en: "Taking a digital bank into new markets.",
+      es: "Llevar un banco digital a nuevos mercados.",
+    },
+    summary: {
+      en: "Experience design for a digital banking product launching in new European markets, translating local business [needs into one product]. [Two or three sentences: the problem and what was done about it.]",
+      es: "Diseño de experiencia para un producto de banca digital que se lanza en nuevos mercados europeos, traduciendo el negocio local [en un solo producto]. [Dos o tres frases: el problema y qué se hizo.]",
+    },
+    challengeTitle: { en: "[The challenge, in a few words]", es: "[El reto, en pocas palabras]" },
+    workTitle: { en: "[The work, in a few words]", es: "[El trabajo, en pocas palabras]" },
+    lead: {
+      decision: { en: "[The decision I made]", es: "[La decisión que tomé]" },
+      tradeoff: { en: "[What it cost]", es: "[Lo que costó]" },
+      status: { en: "[Where the work stands today]", es: "[En qué punto está hoy]" },
+    },
+    facts: {
+      client: { en: "A leading Spanish bank", es: "Un banco español líder" },
+      role: { en: "[Role]", es: "[Rol]" },
+      team: { en: "[Team]", es: "[Equipo]" },
+      date: { en: "[Dates], 2026", es: "[Fechas], 2026" },
+    },
+    challenge: [{ en: "[The challenge.]", es: "[El reto.]" }],
+    decisions: [],
+    gallery: [],
+    results: [{ en: "[Results.]", es: "[Resultados.]" }],
+    learnings: [{ en: "[What I learned.]", es: "[Lo que aprendí.]" }],
+  },
   innohub: {
     headline: {
       en: "Innovation as everyone's job.",

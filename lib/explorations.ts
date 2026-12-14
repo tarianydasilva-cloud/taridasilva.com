@@ -21,6 +21,9 @@ export const intro: Localized = {
 // Filled spaces, by position (1 = top left, 56 = bottom right on desktop).
 const filled: Record<number, Exploration> = {
   // Draft: the freim logo as textured 3D pieces, printed on a white tee, on black (to be redone on a blank mockup).
+  // Design Ops & Strategy, now off the main grid: the intake flow and the artefacts behind it.
+  51: { src: "/projects/design-ops-strategy/intake-flow.png", label: "DESIGNOPS_01.PNG" },
+  52: { src: "/projects/design-ops-strategy/artefacts.png", label: "DESIGNOPS_02.PNG" },
   // Jeans: an orange whip stitch along the pocket opening, ending in a satin-stitch dot (draft on a reference photo).
   53: { src: "/explorations/jeans-pocket.jpg", label: "DENIM_01.JPG" },
   // Pills and dots: a frozen moment of them falling, from a physics simulation, on #000 (no words).

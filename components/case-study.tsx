@@ -3,7 +3,7 @@
 import Link from "next/link"
 import type { ReactNode } from "react"
 import { caseStudies, type GalleryItem } from "@/lib/case-studies"
-import { projects } from "@/lib/projects"
+import { listedProjects, projects } from "@/lib/projects"
 import { cn } from "@/lib/utils"
 import { useLanguage } from "./language-provider"
 import { Quote, Scene, ServicesPhone } from "./case-study-scenes"
@@ -94,13 +94,14 @@ function Media({ item }: { item: GalleryItem }) {
 // trade-off and status, the challenge, then the work with its pictures, closing on what it taught.
 export function CaseStudy({ slug }: { slug: string }) {
   const { locale, t } = useLanguage()
-  const index = projects.findIndex((project) => project.slug === slug)
-  const project = projects[index]
+  const project = projects.find((item) => item.slug === slug)
   const study = caseStudies[slug]
   if (!project || !study) return null
 
-  const previous = projects[(index - 1 + projects.length) % projects.length]
-  const next = projects[(index + 1) % projects.length]
+  // The arrows only walk the listed projects; a hidden case study points back into them.
+  const at = listedProjects.findIndex((item) => item.slug === slug)
+  const previous = at === -1 ? listedProjects[listedProjects.length - 1] : listedProjects[(at - 1 + listedProjects.length) % listedProjects.length]
+  const next = at === -1 ? listedProjects[0] : listedProjects[(at + 1) % listedProjects.length]
   const facts = (["client", "role", "team", "date"] as const).map((key) => ({
     label: t.caseStudy.facts[key],
     value: study.facts[key][locale],
